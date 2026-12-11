@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ThingDef Name="RBApparelBase" ParentName="ApparelBase" Abstract="True">
+		<thingCategories>
+			<li>Apparel</li>
+		</thingCategories>
+		<tradeTags>
+			<li>Clothing</li>
+		</tradeTags>
+		<recipeMaker>
+			<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+			<workSkill>Crafting</workSkill>
+			<effectWorking>Tailor</effectWorking>
+			<soundWorking>Recipe_Tailor</soundWorking>
+			<recipeUsers>
+				<li>RBACraft</li>
+			</recipeUsers>
+		</recipeMaker>
+		<statBases>
+			<EquipDelay>1</EquipDelay>
+		</statBases>
+		<apparel>
+			<defaultOutfitTags>
+				<li>Worker</li>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+			<canBeDesiredForIdeo>true</canBeDesiredForIdeo>
+			<countsAsClothingForNudity>true</countsAsClothingForNudity>
+		</apparel>
+		<colorGenerator Class="ColorGenerator_StandardApparel" />
+	</ThingDef>
+
+	<ThingDef Name="RBApparelRestrictedBase" ParentName="RBApparelBase" Abstract="True">
+		<modExtensions>
+			<li Class="BodyTypeApparelRestrictions.ApparelBodyTypeExtension">
+				<allowedBodyTypes>
+					<li>Female</li>
+					<li>Thin</li>
+				</allowedBodyTypes>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+</Defs>

@@ -1,229 +1,104 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs> 
-	<ThingDef Name="PastiesTorsoOSBase" Abstract="True">
-		<thingClass>Apparel</thingClass>
-		<category>Item</category>
-		<tickerType>Never</tickerType>
-			
-			<recipeMaker>
-			  <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
-			  <workSkill>Crafting</workSkill>
-			  <effectWorking>Tailor</effectWorking>
-			  <soundWorking>Recipe_Tailor</soundWorking>
-			  <skillRequirements>
+	<ThingDef Name="PastiesTorsoOSBase" ParentName="RBApparelRestrictedBase" Abstract="True">
+		<recipeMaker>
+			<skillRequirements>
 				<Crafting>3</Crafting>
-			  </skillRequirements>
-			  <recipeUsers>
-				<li>RBACraft</li>
-			  </recipeUsers>
-			</recipeMaker>
-			
-	        <costStuffCount>50</costStuffCount>
-			<stuffCategories>
-				<li>Fabric</li>
-				<li>Leathery</li>
-				<li>Metallic</li>
-			</stuffCategories>
-			
-			<thingCategories>
-				<li>Apparel</li>
-			</thingCategories>
-			
-			<statBases>
-				<MaxHitPoints>100</MaxHitPoints>
-				<WorkToMake>300</WorkToMake>
-				<Mass>0.05</Mass>
-				<StuffEffectMultiplierArmor>0.05</StuffEffectMultiplierArmor>
-				<StuffEffectMultiplierInsulation_Cold>0.05</StuffEffectMultiplierInsulation_Cold>
-				<StuffEffectMultiplierInsulation_Heat>0.05</StuffEffectMultiplierInsulation_Heat>
-				<EquipDelay>1</EquipDelay>
-			</statBases>
-			
-			<equippedStatOffsets>
-				<TradePriceImprovement>0.05</TradePriceImprovement>
-				<NegotiationAbility>0.05</NegotiationAbility>
-				<PawnBeauty>1</PawnBeauty>
-			</equippedStatOffsets>
-			
-			<apparel>
-				<bodyPartGroups>
-					<li>Torso</li>
-				</bodyPartGroups>
-				<layers>
-					<li>OnSkin</li>
-				</layers>
-				<tags>
-					<li></li>
-				</tags>
-				<defaultOutfitTags>
-					<li>Worker</li>
-					<li>Soldier</li>
-				</defaultOutfitTags>
-				<canBeDesiredForIdeo>true</canBeDesiredForIdeo>
-				<countsAsClothingForNudity>true</countsAsClothingForNudity>
-			</apparel>
-			<colorGenerator Class="ColorGenerator_StandardApparel" />
-			<comps>
-			<li Class="CompProperties_Forbiddable" />
-			</comps>
-			<modExtensions>
-				<li Class="BodyTypeApparelRestrictions.ApparelBodyTypeExtension">
-				<allowedBodyTypes>
-					<li>Female</li>
-					<li>Thin</li>
-				</allowedBodyTypes>
-				</li>
-			</modExtensions>
+			</skillRequirements>
+		</recipeMaker>
+		<costStuffCount>50</costStuffCount>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+			<li>Metallic</li>
+		</stuffCategories>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<WorkToMake>300</WorkToMake>
+			<Mass>0.05</Mass>
+			<StuffEffectMultiplierArmor>0.05</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.05</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.05</StuffEffectMultiplierInsulation_Heat>
+		</statBases>
+		<equippedStatOffsets>
+			<TradePriceImprovement>0.05</TradePriceImprovement>
+			<NegotiationAbility>0.05</NegotiationAbility>
+			<PawnBeauty>1</PawnBeauty>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+			</bodyPartGroups>
+			<layers>
+				<li>OnSkin</li>
+			</layers>
+		</apparel>
 	</ThingDef>
 	
-	<ThingDef Name="ReverseOSBase" Abstract="True">
-        <thingClass>Apparel</thingClass>
-		<category>Item</category>
-		<tickerType>Never</tickerType>
-
-        <recipeMaker>
-			<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
-			<workSkill>Crafting</workSkill>
-			<effectWorking>Tailor</effectWorking>
-			<soundWorking>Recipe_Tailor</soundWorking>
+	<ThingDef Name="ReverseOSBase" ParentName="RBApparelRestrictedBase" Abstract="True">
+		<recipeMaker>
 			<skillRequirements>
 				<Crafting>5</Crafting>
 			</skillRequirements>
-			<recipeUsers>
-				<li>RBACraft</li>
-			</recipeUsers>
-        </recipeMaker>
-
-        <costStuffCount>100</costStuffCount>
-        <stuffCategories>
-          <li>Fabric</li>
-		  <li>Leathery</li>
-		  <li>Metallic</li>
-        </stuffCategories>
-		
-        <thingCategories>
-          <li>Apparel</li>
-        </thingCategories>
-		
-        <statBases>
-          <MaxHitPoints>200</MaxHitPoints>
-          <WorkToMake>1800</WorkToMake>
-          <Mass>0.4</Mass>
-          <StuffEffectMultiplierArmor>0.3</StuffEffectMultiplierArmor>
-          <StuffEffectMultiplierInsulation_Cold>0.6</StuffEffectMultiplierInsulation_Cold>
-          <StuffEffectMultiplierInsulation_Heat>0.4</StuffEffectMultiplierInsulation_Heat>
-          <EquipDelay>1</EquipDelay>
-        </statBases>
-		
+		</recipeMaker>
+		<costStuffCount>100</costStuffCount>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+			<li>Metallic</li>
+		</stuffCategories>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToMake>1800</WorkToMake>
+			<Mass>0.4</Mass>
+			<StuffEffectMultiplierArmor>0.3</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.6</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.4</StuffEffectMultiplierInsulation_Heat>
+		</statBases>
 		<equippedStatOffsets>
 			<TradePriceImprovement>0.05</TradePriceImprovement>
 			<NegotiationAbility>0.05</NegotiationAbility>
 		</equippedStatOffsets>
-		
-        <apparel>
-          <bodyPartGroups>
-			<li>Arms</li>
-			<li>Legs</li>
-          </bodyPartGroups>
-          <layers>
-            <li>OnSkin</li>
-          </layers>
-          <tags>
-            <li></li>
-          </tags>
-          <defaultOutfitTags>
-            <li>Worker</li>
-            <li>Soldier</li>
-          </defaultOutfitTags>
-          <canBeDesiredForIdeo>true</canBeDesiredForIdeo>
-		  <countsAsClothingForNudity>true</countsAsClothingForNudity>
-        </apparel>
-		<colorGenerator Class="ColorGenerator_StandardApparel" />
-		<comps>
-			<li Class="CompProperties_Forbiddable" />
-		</comps>
-		<modExtensions>
-			<li Class="BodyTypeApparelRestrictions.ApparelBodyTypeExtension">
-			<allowedBodyTypes>
-				<li>Female</li>
-				<li>Thin</li>
-			</allowedBodyTypes>
-			</li>
-		</modExtensions>
-		
-    </ThingDef>
+		<apparel>
+			<bodyPartGroups>
+				<li>Arms</li>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<layers>
+				<li>OnSkin</li>
+			</layers>
+		</apparel>
+	</ThingDef>
 	
-	<ThingDef Name="RDetachedCollarBase" Abstract="True">
-        <thingClass>Apparel</thingClass>
-		<category>Item</category>
-		<tickerType>Never</tickerType>
-		
+	<ThingDef Name="RDetachedCollarBase" ParentName="RBApparelRestrictedBase" Abstract="True">
 		<recipeMaker>
-			<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
-			<workSkill>Crafting</workSkill>
-			<effectWorking>Tailor</effectWorking>
-			<soundWorking>Recipe_Tailor</soundWorking>
 			<skillRequirements>
 				<Crafting>5</Crafting>
 			</skillRequirements>
-			<recipeUsers>
-				<li>RBACraft</li>
-			</recipeUsers>
-        </recipeMaker>
-
-        <costStuffCount>30</costStuffCount>
-        <stuffCategories>
-          <li>Fabric</li>
-          <li>Leathery</li>
-        </stuffCategories>
-		
-        <thingCategories>
-          <li>Apparel</li>
-        </thingCategories>
-		
-        <statBases>
-          <MaxHitPoints>100</MaxHitPoints>
-          <WorkToMake>500</WorkToMake>
-          <Mass>0.1</Mass>
-          <StuffEffectMultiplierArmor>0.05</StuffEffectMultiplierArmor>
-          <StuffEffectMultiplierInsulation_Cold>0.02</StuffEffectMultiplierInsulation_Cold>
-          <StuffEffectMultiplierInsulation_Heat>0.01</StuffEffectMultiplierInsulation_Heat>
-          <EquipDelay>1</EquipDelay>
-        </statBases>
-
-        <apparel>
-          <bodyPartGroups>
-			<li>Neck</li>
-          </bodyPartGroups>
-          <layers>
-            <li>Middle</li>
-          </layers>
-          <tags>
-            <li></li>
-          </tags>
-          <defaultOutfitTags>
-            <li>Worker</li>
-            <li>Soldier</li>
-          </defaultOutfitTags>
-          <canBeDesiredForIdeo>true</canBeDesiredForIdeo>
-		  <countsAsClothingForNudity>true</countsAsClothingForNudity>
-        </apparel>
-
-        <colorGenerator Class="ColorGenerator_StandardApparel" />
-		<comps>
-			<li Class="CompProperties_Forbiddable" />
-		</comps>
-		<modExtensions>
-			<li Class="BodyTypeApparelRestrictions.ApparelBodyTypeExtension">
-			<allowedBodyTypes>
-				<li>Female</li>
-				<li>Thin</li>
-			</allowedBodyTypes>
-			</li>
-		</modExtensions>
-    </ThingDef>
+		</recipeMaker>
+		<costStuffCount>30</costStuffCount>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<WorkToMake>500</WorkToMake>
+			<Mass>0.1</Mass>
+			<StuffEffectMultiplierArmor>0.05</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.02</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.01</StuffEffectMultiplierInsulation_Heat>
+		</statBases>
+		<apparel>
+			<bodyPartGroups>
+				<li>Neck</li>
+			</bodyPartGroups>
+			<layers>
+				<li>Middle</li>
+			</layers>
+		</apparel>
+	</ThingDef>
 	
-<!-- CHILD DEFS -->
 	
 	<ThingDef ParentName="PastiesTorsoOSBase">
         <defName>BlPas</defName>

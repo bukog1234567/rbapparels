@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ThingDef Name="SpecialSetBase" ParentName="RBApparelRestrictedBase" Abstract="True">
+		<recipeMaker>
+			<skillRequirements>
+				<Crafting>3</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+			</bodyPartGroups>
+			<layers>
+				<li>OnSkin</li>
+			</layers>
+			<defaultOutfitTags Inherit="False">
+				<li>Worker</li>
+			</defaultOutfitTags>
+			<useWornGraphicMask>false</useWornGraphicMask>
+		</apparel>
+	</ThingDef>
+
+	<ThingDef ParentName="SpecialSetBase">
+		<defName>Leaf1Set</defName>
+		<label>Plant - Leaf Bikini</label>
+		<description>Part of the Plant Series. A skimpy set of broad leaves tied together with plant fibers that covers little more than the bare minimum. It is light, surprisingly comfortable, and leaves the wearer feeling closer to nature, allowing her to tend and harvest crops with ease. The leaves are fragile and will not last long in rough conditions.</description>
+		<recipeMaker>
+			<skillRequirements>
+				<Crafting>4</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Things/Apparel/Special/Plant1</texPath>
+		</graphicData>
+		<costList>
+			<WoodLog>200</WoodLog>
+		</costList>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<WorkToMake>2000</WorkToMake>
+			<Mass>0.3</Mass>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<PlantWorkSpeed>0.3</PlantWorkSpeed>
+			<PlantHarvestYield>0.2</PlantHarvestYield>
+		</equippedStatOffsets>
+		<apparel>
+			<wornGraphicPath>Things/Apparel/Special/Plant1</wornGraphicPath>
+		</apparel>
+	</ThingDef>
+
+	<ThingDef ParentName="SpecialSetBase">
+		<defName>UCon1Set</defName>
+		<label>Used Condom - Microbikini I</label>
+		<description>Part of the Used Condom Series. A microbikini made of thin straps and tiny patches of cloth, with a few used condoms dangling from the strings like trophies. It is practically nude and not exactly hygienic.</description>
+		<recipeMaker>
+			<skillRequirements>
+				<Crafting>5</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Things/Apparel/Special/UCon1</texPath>
+		</graphicData>
+		<costList>
+			<Cloth>150</Cloth>
+			<UsedCondom MayRequire="rim.job.world">5</UsedCondom>
+		</costList>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToMake>2400</WorkToMake>
+			<Mass>0.6</Mass>
+			<EquipDelay>3</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<ImmunityGainSpeed>0.1</ImmunityGainSpeed>
+			<PainShockThreshold>0.1</PainShockThreshold>
+			<MentalBreakThreshold>-0.03</MentalBreakThreshold>
+		</equippedStatOffsets>
+		<apparel>
+			<wornGraphicPath>Things/Apparel/Special/UCon1</wornGraphicPath>
+		</apparel>
+	</ThingDef>
+
+	<ThingDef ParentName="SpecialSetBase">
+		<defName>UCon2Set</defName>
+		<label>Used Condom - Microbikini II</label>
+		<description>Part of the Used Condom Series. An upgraded version of the first microbikini, with many more used condoms hanging from the straps and clinking with every step. The wearer shows off her experience for all to see.</description>
+		<recipeMaker>
+			<skillRequirements>
+				<Crafting>6</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Things/Apparel/Special/UCon2</texPath>
+		</graphicData>
+		<costList>
+			<UCon1Set>1</UCon1Set>
+			<UsedCondom MayRequire="rim.job.world">5</UsedCondom>
+		</costList>
+		<statBases>
+			<MaxHitPoints>250</MaxHitPoints>
+			<WorkToMake>1000</WorkToMake>
+			<Mass>0.8</Mass>
+			<EquipDelay>3</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<ImmunityGainSpeed>0.175</ImmunityGainSpeed>
+			<PainShockThreshold>0.175</PainShockThreshold>
+			<MentalBreakThreshold>-0.055</MentalBreakThreshold>
+		</equippedStatOffsets>
+		<apparel>
+			<wornGraphicPath>Things/Apparel/Special/UCon2</wornGraphicPath>
+		</apparel>
+	</ThingDef>
+
+	<ThingDef ParentName="SpecialSetBase">
+		<defName>UCon3Set</defName>
+		<label>Used Condom - Microbikini III</label>
+		<description>Part of the Used Condom Series. The ultimate microbikini, so covered in used condoms that the straps barely hold under the weight. It is a particular but undeniable badge of honor.</description>
+		<recipeMaker>
+			<skillRequirements>
+				<Crafting>7</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Things/Apparel/Special/UCon3</texPath>
+		</graphicData>
+		<costList>
+			<UCon2Set>1</UCon2Set>
+			<UsedCondom MayRequire="rim.job.world">5</UsedCondom>
+		</costList>
+		<statBases>
+			<MaxHitPoints>300</MaxHitPoints>
+			<WorkToMake>1200</WorkToMake>
+			<Mass>1</Mass>
+			<EquipDelay>3</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<ImmunityGainSpeed>0.25</ImmunityGainSpeed>
+			<PainShockThreshold>0.25</PainShockThreshold>
+			<MentalBreakThreshold>-0.08</MentalBreakThreshold>
+		</equippedStatOffsets>
+		<apparel>
+			<wornGraphicPath>Things/Apparel/Special/UCon3</wornGraphicPath>
+		</apparel>
+	</ThingDef>
+
+</Defs>

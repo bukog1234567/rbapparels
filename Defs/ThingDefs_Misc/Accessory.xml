@@ -1,114 +1,58 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs> 
-	<ThingDef Name="EarsAndTailBase" Abstract="True">
-		<thingClass>Apparel</thingClass>
-		<category>Item</category>
-		<tickerType>Never</tickerType>
+	<ThingDef Name="EarsAndTailBase" ParentName="RBApparelBase" Abstract="True">
 		<recipeMaker>
-			  <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
-			  <workSkill>Crafting</workSkill>
-			  <effectWorking>Tailor</effectWorking>
-			  <soundWorking>Recipe_Tailor</soundWorking>
-			  <skillRequirements>
+			<skillRequirements>
 				<Crafting>4</Crafting>
-			  </skillRequirements>
-			  <recipeUsers>
-				<li>RBACraft</li>
-			  </recipeUsers>
+			</skillRequirements>
 		</recipeMaker>
 		<costStuffCount>30</costStuffCount>
-        <stuffCategories>
-          <li>Fabric</li>
-          <li>Leathery</li>
-        </stuffCategories>
-		<thingCategories>
-          <li>Apparel</li>
-        </thingCategories>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
 		<statBases>
-          <MaxHitPoints>100</MaxHitPoints>
-          <WorkToMake>100</WorkToMake>
-          <Mass>0.1</Mass>
-          <StuffEffectMultiplierArmor>0.05</StuffEffectMultiplierArmor>
-          <StuffEffectMultiplierInsulation_Cold>0.02</StuffEffectMultiplierInsulation_Cold>
-          <StuffEffectMultiplierInsulation_Heat>0.01</StuffEffectMultiplierInsulation_Heat>
-          <EquipDelay>1</EquipDelay>
-        </statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<WorkToMake>100</WorkToMake>
+			<Mass>0.1</Mass>
+			<StuffEffectMultiplierArmor>0.05</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.02</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.01</StuffEffectMultiplierInsulation_Heat>
+		</statBases>
 		<apparel>
-          <bodyPartGroups>
-            <li>UpperHead</li>
-          </bodyPartGroups>
-          <layers>
-            <li>Overhead</li>
-          </layers>
-          <tags>
-            <li></li>
-          </tags>
-          <defaultOutfitTags>
-            <li>Worker</li>
-            <li>Soldier</li>
-          </defaultOutfitTags>
-          <canBeDesiredForIdeo>true</canBeDesiredForIdeo>
-		  <countsAsClothingForNudity>true</countsAsClothingForNudity>
-        </apparel>
-		<colorGenerator Class="ColorGenerator_StandardApparel" />
-		<comps>
-			<li Class="CompProperties_Forbiddable" />
-		</comps>
+			<bodyPartGroups>
+				<li>UpperHead</li>
+			</bodyPartGroups>
+			<layers>
+				<li>Overhead</li>
+			</layers>
+		</apparel>
 	</ThingDef>
 
-	<ThingDef Name="HatUHOHBase" Abstract="True">
-		<thingClass>Apparel</thingClass>
-		<category>Item</category>
-		<tickerType>Never</tickerType>
+	<ThingDef Name="HatUHOHBase" ParentName="RBApparelBase" Abstract="True">
 		<recipeMaker>
-			  <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
-			  <workSkill>Crafting</workSkill>
-			  <effectWorking>Tailor</effectWorking>
-			  <soundWorking>Recipe_Tailor</soundWorking>
-			  <skillRequirements>
+			<skillRequirements>
 				<Crafting>4</Crafting>
-			  </skillRequirements>
-			  <recipeUsers>
-				<li>RBACraft</li>
-			  </recipeUsers>
+			</skillRequirements>
 		</recipeMaker>
-
-		<thingCategories>
-          <li>Apparel</li>
-        </thingCategories>
 		<statBases>
-          <MaxHitPoints>100</MaxHitPoints>
-          <WorkToMake>100</WorkToMake>
-          <Mass>0.1</Mass>
-          <StuffEffectMultiplierArmor>0.05</StuffEffectMultiplierArmor>
-          <StuffEffectMultiplierInsulation_Cold>0.02</StuffEffectMultiplierInsulation_Cold>
-          <StuffEffectMultiplierInsulation_Heat>0.01</StuffEffectMultiplierInsulation_Heat>
-          <EquipDelay>1</EquipDelay>
-        </statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<WorkToMake>100</WorkToMake>
+			<Mass>0.1</Mass>
+			<StuffEffectMultiplierArmor>0.05</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.02</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.01</StuffEffectMultiplierInsulation_Heat>
+		</statBases>
 		<apparel>
-          <bodyPartGroups>
-            <li>UpperHead</li>
-          </bodyPartGroups>
-          <layers>
-            <li>Overhead</li>
-          </layers>
-          <tags>
-            <li></li>
-          </tags>
-          <defaultOutfitTags>
-            <li>Worker</li>
-            <li>Soldier</li>
-          </defaultOutfitTags>
-          <canBeDesiredForIdeo>true</canBeDesiredForIdeo>
-		  <countsAsClothingForNudity>true</countsAsClothingForNudity>
-        </apparel>
-		<colorGenerator Class="ColorGenerator_StandardApparel" />
-		<comps>
-			<li Class="CompProperties_Forbiddable" />
-		</comps>
+			<bodyPartGroups>
+				<li>UpperHead</li>
+			</bodyPartGroups>
+			<layers>
+				<li>Overhead</li>
+			</layers>
+		</apparel>
 	</ThingDef>
 
-<!-- CHILD DEFS -->
   
     <ThingDef ParentName="EarsAndTailBase">
         <defName>BBEars</defName>
@@ -160,7 +104,7 @@
 			<SocialImpact>0.1</SocialImpact>
 		</equippedStatOffsets>
 		<costList>
-			<Gold>3.0</Gold>
+			<Gold>3</Gold>
 		</costList>
         <costStuffCount>20</costStuffCount>
         <stuffCategories>
@@ -174,84 +118,50 @@
         </apparel>
     </ThingDef>
  
- <!-- NO PARENT, LET'S CALL THIS "ORPHAN" -->
  
-  <ThingDef>
-        <thingClass>Apparel</thingClass>
+	<ThingDef ParentName="RBApparelRestrictedBase">
 		<defName>BellColl</defName>
 		<label>Cow - Bell Collar</label>
-        <description>Part of the Cow Series. A small black collar with a singular bell to be worn around the neck. Historically put on grazing farm animals for easy tracking and safety. It still serves mostly the same purpose, and can be placed on all kinds of livestock- sheep, goats, cattle, and on some strrange places, humans. This happens to be the lattermost one.</description>
-        <recipeMaker>
-			  <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
-			  <workSkill>Crafting</workSkill>
-			  <effectWorking>Tailor</effectWorking>
-			  <soundWorking>Recipe_Tailor</soundWorking>
-			  <skillRequirements>
+		<description>Part of the Cow Series. A small black collar with a singular bell to be worn around the neck. Historically put on grazing farm animals for easy tracking and safety. It still serves mostly the same purpose, and can be placed on all kinds of livestock- sheep, goats, cattle, and on some strrange places, humans. This happens to be the lattermost one.</description>
+		<recipeMaker>
+			<skillRequirements>
 				<Crafting>4</Crafting>
-			  </skillRequirements>
-			  <recipeUsers>
-				<li>RBACraft</li>
-			  </recipeUsers>
+			</skillRequirements>
 		</recipeMaker>
-        <graphicData>
-          <texPath>Things/Apparel/Accessory/BellColl</texPath>
-          <graphicClass>Graphic_Single</graphicClass>
-        </graphicData>
+		<graphicData>
+			<texPath>Things/Apparel/Accessory/BellColl</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
 		<equippedStatOffsets>
 			<SlaveSuppressionOffset>0.2</SlaveSuppressionOffset>
 		</equippedStatOffsets>
 		<costList>
-			<Gold>1.0</Gold>
+			<Gold>1</Gold>
 		</costList>
-        <costStuffCount>30</costStuffCount>
-        <stuffCategories>
-          <li>Fabric</li>
-		  <li>Leathery</li>
-        </stuffCategories>
-        <thingCategories>
-          <li>Apparel</li>
-        </thingCategories>
-        <statBases>
-          <MaxHitPoints>100</MaxHitPoints>
-          <WorkToMake>100</WorkToMake>
-          <Mass>0.1</Mass>
-          <StuffEffectMultiplierArmor>0.03</StuffEffectMultiplierArmor>
-          <StuffEffectMultiplierInsulation_Cold>0.01</StuffEffectMultiplierInsulation_Cold>
-          <StuffEffectMultiplierInsulation_Heat>0.01</StuffEffectMultiplierInsulation_Heat>
-          <EquipDelay>1</EquipDelay>
-        </statBases>
-        <apparel>
-          <bodyPartGroups>
-            <li>Neck</li>
-          </bodyPartGroups>
-          <wornGraphicPath>Things/Apparel/Accessory/BellColl</wornGraphicPath>
-		  <useWornGraphicMask>true</useWornGraphicMask>
-          <layers>
-            <li>Middle</li>
-          </layers>
-          <tags>
-            <li></li>
-          </tags>
-          <defaultOutfitTags>
-            <li>Worker</li>
-            <li>Soldier</li>
-          </defaultOutfitTags>
-          <canBeDesiredForIdeo>true</canBeDesiredForIdeo>
-		  <countsAsClothingForNudity>true</countsAsClothingForNudity>
-        </apparel>
-        <colorGenerator Class="ColorGenerator_StandardApparel" />
-		<comps>
-			<li Class="CompProperties_Forbiddable" />
-		</comps>
-		<modExtensions>
-			<li Class="BodyTypeApparelRestrictions.ApparelBodyTypeExtension">
-			<allowedBodyTypes>
-				<li>Female</li>
-				<li>Thin</li>
-			</allowedBodyTypes>
-			</li>
-		</modExtensions>
-    </ThingDef>
+		<costStuffCount>30</costStuffCount>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<WorkToMake>100</WorkToMake>
+			<Mass>0.1</Mass>
+			<StuffEffectMultiplierArmor>0.03</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.01</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.01</StuffEffectMultiplierInsulation_Heat>
+		</statBases>
+		<apparel>
+			<bodyPartGroups>
+				<li>Neck</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/Accessory/BellColl</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<layers>
+				<li>Middle</li>
+			</layers>
+		</apparel>
+	</ThingDef>
 	
 	 <ThingDef ParentName="EarsAndTailBase">
         <defName>CowEH</defName>
@@ -271,78 +181,45 @@
         </apparel>
     </ThingDef>
 	
-	<ThingDef>
-        <thingClass>Apparel</thingClass>
+	<ThingDef ParentName="RBApparelRestrictedBase">
 		<defName>BTail</defName>
-        <label>Accessory - Bunny Tail</label>
-        <description>A piece of fluffy ball pasted onto the lower back to simulate the tail of a bunny. A bunny's tail isn't actually circular, it curls upon itself and the fur around it sticks outward in all directions which is how it ends up how it looks. But that isn't the case for this accessory, it simply is a circular fluff.</description>
-        <recipeMaker>
-			  <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
-			  <workSkill>Crafting</workSkill>
-			  <effectWorking>Tailor</effectWorking>
-			  <soundWorking>Recipe_Tailor</soundWorking>
-			  <skillRequirements>
+		<label>Accessory - Bunny Tail</label>
+		<description>A piece of fluffy ball pasted onto the lower back to simulate the tail of a bunny. A bunny's tail isn't actually circular, it curls upon itself and the fur around it sticks outward in all directions which is how it ends up how it looks. But that isn't the case for this accessory, it simply is a circular fluff.</description>
+		<recipeMaker>
+			<skillRequirements>
 				<Crafting>4</Crafting>
-			  </skillRequirements>
-			  <recipeUsers>
-				<li>RBACraft</li>
-			  </recipeUsers>
+			</skillRequirements>
 		</recipeMaker>
-        <graphicData>
-          <texPath>Things/Apparel/Accessory/BTail</texPath>
-          <graphicClass>Graphic_Single</graphicClass>
-        </graphicData>
+		<graphicData>
+			<texPath>Things/Apparel/Accessory/BTail</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
 		<equippedStatOffsets>
 			<PawnBeauty>1</PawnBeauty>
 		</equippedStatOffsets>
-        <costStuffCount>30</costStuffCount>
-        <stuffCategories>
-          <li>Fabric</li>
-          <li>Leathery</li>
-        </stuffCategories>
-        <thingCategories>
-          <li>Apparel</li>
-        </thingCategories>
-        <statBases>
-          <MaxHitPoints>100</MaxHitPoints>
-          <WorkToMake>100</WorkToMake>
-          <Mass>0.1</Mass>
-          <StuffEffectMultiplierArmor>0.02</StuffEffectMultiplierArmor>
-          <StuffEffectMultiplierInsulation_Cold>0.01</StuffEffectMultiplierInsulation_Cold>
-          <StuffEffectMultiplierInsulation_Heat>0.01</StuffEffectMultiplierInsulation_Heat>
-          <EquipDelay>1</EquipDelay>
-        </statBases>
-        <apparel>
-          <bodyPartGroups>
-            <li>Legs</li>
-          </bodyPartGroups>
-          <wornGraphicPath>Things/Apparel/Accessory/BTail</wornGraphicPath>
-		  <useWornGraphicMask>true</useWornGraphicMask>
-          <layers>
-            <li>Middle</li>
-          </layers>
-          <tags>
-            <li></li>
-          </tags>
-          <defaultOutfitTags>
-            <li>Worker</li>
-            <li>Soldier</li>
-          </defaultOutfitTags>
-          <canBeDesiredForIdeo>true</canBeDesiredForIdeo>
-		  <countsAsClothingForNudity>true</countsAsClothingForNudity>
-        </apparel>
-        <colorGenerator Class="ColorGenerator_StandardApparel" />
-		<comps>
-			<li Class="CompProperties_Forbiddable" />
-		</comps>
-		<modExtensions>
-			<li Class="BodyTypeApparelRestrictions.ApparelBodyTypeExtension">
-			<allowedBodyTypes>
-				<li>Female</li>
-				<li>Thin</li>
-			</allowedBodyTypes>
-			</li>
-		</modExtensions>
-    </ThingDef>
+		<costStuffCount>30</costStuffCount>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<WorkToMake>100</WorkToMake>
+			<Mass>0.1</Mass>
+			<StuffEffectMultiplierArmor>0.02</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.01</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.01</StuffEffectMultiplierInsulation_Heat>
+		</statBases>
+		<apparel>
+			<bodyPartGroups>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/Accessory/BTail</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<layers>
+				<li>Middle</li>
+			</layers>
+		</apparel>
+	</ThingDef>
 
-</Defs>
+</Defs>

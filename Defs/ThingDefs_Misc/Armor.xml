@@ -1,59 +1,28 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs> 
-	<ThingDef Name="ArmorSetMBase" Abstract="True">
-		<thingClass>Apparel</thingClass>
-		<category>Item</category>
-		<tickerType>Never</tickerType>
-		
+	<ThingDef Name="ArmorSetMBase" ParentName="RBApparelRestrictedBase" Abstract="True">
 		<recipeMaker>
-			  <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
-			  <workSkill>Crafting</workSkill>
-			  <effectWorking>Tailor</effectWorking>
-			  <soundWorking>Recipe_Tailor</soundWorking>
-			  <skillRequirements>
+			<skillRequirements>
 				<Crafting>7</Crafting>
-			  </skillRequirements>
-			  <recipeUsers>
-				<li>RBACraft</li>
-			  </recipeUsers>
+			</skillRequirements>
 		</recipeMaker>
-		<thingCategories>
-          <li>Apparel</li>
-        </thingCategories>
-        <statBases>
-          <MaxHitPoints>500</MaxHitPoints>
-          <WorkToMake>600</WorkToMake>
-          <Mass>0.75</Mass>
-          <StuffEffectMultiplierArmor>0.25</StuffEffectMultiplierArmor>
-          <StuffEffectMultiplierInsulation_Cold>0.3</StuffEffectMultiplierInsulation_Cold>
-          <StuffEffectMultiplierInsulation_Heat>0.3</StuffEffectMultiplierInsulation_Heat>
-          <EquipDelay>3</EquipDelay>
-        </statBases>
+		<statBases>
+			<MaxHitPoints>500</MaxHitPoints>
+			<WorkToMake>600</WorkToMake>
+			<Mass>0.75</Mass>
+			<StuffEffectMultiplierArmor>0.25</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.3</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.3</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>3</EquipDelay>
+		</statBases>
 		<apparel>
-          <layers>
-            <li>Middle</li>
-          </layers>
-          <tags>
-            <li></li>
-          </tags>
-          <defaultOutfitTags>
-            <li>Soldier</li>
-          </defaultOutfitTags>
-          <canBeDesiredForIdeo>true</canBeDesiredForIdeo>
-		  <countsAsClothingForNudity>true</countsAsClothingForNudity>
-        </apparel>
-		<colorGenerator Class="ColorGenerator_StandardApparel" />
-		<comps>
-			<li Class="CompProperties_Forbiddable" />
-		</comps>
-		<modExtensions>
-			<li Class="BodyTypeApparelRestrictions.ApparelBodyTypeExtension">
-			<allowedBodyTypes>
-				<li>Female</li>
-				<li>Thin</li>
-			</allowedBodyTypes>
-			</li>
-		</modExtensions>
+			<layers>
+				<li>Middle</li>
+			</layers>
+			<defaultOutfitTags Inherit="False">
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
 	</ThingDef>
 	
 	<ThingDef ParentName="ArmorSetMBase">
@@ -69,7 +38,7 @@
           <li>Metallic</li>
         </stuffCategories>
 		<costList>
-			<Gold>10.0</Gold>
+			<Gold>10</Gold>
 		</costList>
 		<statBases>
 		  <Mass>2</Mass>
@@ -146,5 +115,5 @@
 		  <useWornGraphicMask>false</useWornGraphicMask>
         </apparel>
     </ThingDef>
-	
-</Defs>
+
+</Defs>

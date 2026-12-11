@@ -1,134 +1,64 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs> 
-    <ThingDef Name="BikiniTorsoOSBase" Abstract="True">
-		<thingClass>Apparel</thingClass>
-		<category>Item</category>
-		<tickerType>Never</tickerType>
-		
+    	<ThingDef Name="BikiniTorsoOSBase" ParentName="RBApparelRestrictedBase" Abstract="True">
 		<recipeMaker>
-			  <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
-			  <workSkill>Crafting</workSkill>
-			  <effectWorking>Tailor</effectWorking>
-			  <soundWorking>Recipe_Tailor</soundWorking>
-			  <skillRequirements>
+			<skillRequirements>
 				<Crafting>4</Crafting>
-			  </skillRequirements>
-			  <recipeUsers>
-				<li>RBACraft</li>
-			  </recipeUsers>
+			</skillRequirements>
 		</recipeMaker>
-		
 		<costStuffCount>75</costStuffCount>
-        <stuffCategories>
-          <li>Fabric</li>
-        </stuffCategories>
-        <thingCategories>
-          <li>Apparel</li>
-        </thingCategories>
-        <statBases>
-          <MaxHitPoints>150</MaxHitPoints>
-          <WorkToMake>600</WorkToMake>
-          <Mass>0.2</Mass>
-          <StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
-          <StuffEffectMultiplierInsulation_Cold>0.2</StuffEffectMultiplierInsulation_Cold>
-          <StuffEffectMultiplierInsulation_Heat>0.2</StuffEffectMultiplierInsulation_Heat>
-          <EquipDelay>1</EquipDelay>
-        </statBases>
+		<stuffCategories>
+			<li>Fabric</li>
+		</stuffCategories>
+		<statBases>
+			<MaxHitPoints>150</MaxHitPoints>
+			<WorkToMake>600</WorkToMake>
+			<Mass>0.2</Mass>
+			<StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.2</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.2</StuffEffectMultiplierInsulation_Heat>
+		</statBases>
 		<apparel>
-          <bodyPartGroups>
-            <li>Torso</li>
-          </bodyPartGroups>
-          <layers>
-            <li>OnSkin</li>
-          </layers>
-          <defaultOutfitTags>
-            <li>Worker</li>
-            <li>Soldier</li>
-          </defaultOutfitTags>
-          <canBeDesiredForIdeo>true</canBeDesiredForIdeo>
-		  <countsAsClothingForNudity>false</countsAsClothingForNudity>
-        </apparel>
-        <colorGenerator Class="ColorGenerator_StandardApparel" />
-		<comps>
-			<li Class="CompProperties_Forbiddable" />
-		</comps>
-		<modExtensions>
-			<li Class="BodyTypeApparelRestrictions.ApparelBodyTypeExtension">
-			<allowedBodyTypes>
-				<li>Female</li>
-				<li>Thin</li>
-			</allowedBodyTypes>
-			</li>
-		</modExtensions>
-		
+			<bodyPartGroups>
+				<li>Torso</li>
+			</bodyPartGroups>
+			<layers>
+				<li>OnSkin</li>
+			</layers>
+			<countsAsClothingForNudity>false</countsAsClothingForNudity>
+		</apparel>
 	</ThingDef>
 
-	<ThingDef Name="ApparelStockingsSetBase" Abstract="True">
-		<thingClass>Apparel</thingClass>
-		<category>Item</category>
-		<tickerType>Never</tickerType>
-		
+	<ThingDef Name="ApparelStockingsSetBase" ParentName="RBApparelRestrictedBase" Abstract="True">
 		<recipeMaker>
-			  <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
-			  <workSkill>Crafting</workSkill>
-			  <effectWorking>Tailor</effectWorking>
-			  <soundWorking>Recipe_Tailor</soundWorking>
-			  <skillRequirements>
+			<skillRequirements>
 				<Crafting>4</Crafting>
-			  </skillRequirements>
-			  <recipeUsers>
-				<li>RBACraft</li>
-			  </recipeUsers>
+			</skillRequirements>
 		</recipeMaker>
-		
 		<costStuffCount>100</costStuffCount>
-        <stuffCategories>
-          <li>Fabric</li>
-        </stuffCategories>
-        <thingCategories>
-          <li>Apparel</li>
-        </thingCategories>
-        <statBases>
-          <MaxHitPoints>200</MaxHitPoints>
-          <WorkToMake>1500</WorkToMake>
-          <Mass>0.4</Mass>
-          <StuffEffectMultiplierArmor>0.3</StuffEffectMultiplierArmor>
-          <StuffEffectMultiplierInsulation_Cold>0.6</StuffEffectMultiplierInsulation_Cold>
-          <StuffEffectMultiplierInsulation_Heat>0.4</StuffEffectMultiplierInsulation_Heat>
-          <EquipDelay>1</EquipDelay>
-        </statBases>
+		<stuffCategories>
+			<li>Fabric</li>
+		</stuffCategories>
+		<statBases>
+			<MaxHitPoints>200</MaxHitPoints>
+			<WorkToMake>1500</WorkToMake>
+			<Mass>0.4</Mass>
+			<StuffEffectMultiplierArmor>0.3</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.6</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.4</StuffEffectMultiplierInsulation_Heat>
+		</statBases>
 		<apparel>
-          <bodyPartGroups>
-			<li>Shoulders</li>
-			<li>Arms</li>
-			<li>Legs</li>
-          </bodyPartGroups>
-          <layers>
-            <li>OnSkin</li>
-          </layers>
-          <defaultOutfitTags>
-            <li>Worker</li>
-            <li>Soldier</li>
-          </defaultOutfitTags>
-          <canBeDesiredForIdeo>true</canBeDesiredForIdeo>
-		  <countsAsClothingForNudity>true</countsAsClothingForNudity>
-        </apparel>
-		<colorGenerator Class="ColorGenerator_StandardApparel" />
-		<comps>
-			<li Class="CompProperties_Forbiddable" />
-		</comps>
-		<modExtensions>
-			<li Class="BodyTypeApparelRestrictions.ApparelBodyTypeExtension">
-			<allowedBodyTypes>
-				<li>Female</li>
-				<li>Thin</li>
-			</allowedBodyTypes>
-			</li>
-		</modExtensions>
-	
+			<bodyPartGroups>
+				<li>Shoulders</li>
+				<li>Arms</li>
+				<li>Legs</li>
+			</bodyPartGroups>
+			<layers>
+				<li>OnSkin</li>
+			</layers>
+		</apparel>
 	</ThingDef>
 
-<!-- CHILD DEFS -->
 	<ThingDef ParentName="BikiniTorsoOSBase">
         <defName>FBik</defName>
         <label>Fur - Fur Bikini</label>
@@ -195,7 +125,7 @@
           <graphicClass>Graphic_Single</graphicClass>
         </graphicData>
         <costList>
-			<Gold>15.0</Gold>
+			<Gold>15</Gold>
 		</costList>
 		<statBases>
           <ArmorRating_Sharp>0.01</ArmorRating_Sharp>
@@ -245,7 +175,6 @@
 		  <useWornGraphicMask>true</useWornGraphicMask>
         </apparel>
     </ThingDef>	
-
 
     <ThingDef ParentName="ApparelStockingsSetBase">
         <defName>CBikS</defName>
@@ -306,4 +235,4 @@
         </apparel>
     </ThingDef>
 
-</Defs>
+</Defs>
